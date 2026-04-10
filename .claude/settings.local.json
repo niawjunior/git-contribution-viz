@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm install three @react-three/fiber @react-three/drei @react-three/postprocessing zustand simple-git chokidar date-fns)",
+      "Bash(npm install -D @types/three)",
+      "Bash(curl -s http://localhost:3000/api/git/snapshot)",
+      "Bash(npm run build)",
+      "Bash(npx tsc --noEmit)",
+      "Bash(npx next:*)"
+    ]
+  }
+}
